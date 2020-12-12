@@ -1,4 +1,4 @@
-You need to provision resources on your host machine properly to achieve best FEMU performance:
+### You need to provision resources on your host machine properly to achieve best FEMU performance:
 
 **1. To avoid resource contention** caused by the noisy neighbors, do not co-run FEMU with other applications on your host server (or at least you need to be sure that your host server has abundant resources to partition between FEMU and your other applications).
 
@@ -26,5 +26,19 @@ Overall, make sure ``#FEMU-polling-threads + 1 (#FEMU-FTL-threads) + #FEMU-VM-vC
 Each FEMU NVMe SSD is entire backed by DRAM for accurate NAND timing emulation. Suppose you want to emulate a 16GB SSD, then you need to make sure you have at least 16GB free DRAM for FEMU to use. Remember to reserve enough DRAM for your host OS as well, which usually needs at least 2-4GB, as well as your guest VM (e.g., `-m 4G`).
 
 Overall, make sure ``FEMU-SSD-size + VM-DRAM-size + 2-4GB (Host-OS) <= Total-DRAM-size-in-your-Host``.
+
+### Attention
+
+- FEMU currently uses its own malloc'ed space for data storage, instead of
+  using image-files.
+
+- Only **Guest Linux version >= 4.14** are supported as FEMU requires the
+  shadow doorbell buffer support in Linux NVMe driver implementation. (Linux
+  4.12, 4.13 are abandoned due to their wrong implementation in doorbell buffer
+  config support.)
+
+- **Optionally**, users can disable the doorbell write operations in guest Linux 
+  NVMe driver for optimal performance. Please refer to ``FEMU Best Practice`` for 
+  how to do this.
 
 
