@@ -6,7 +6,9 @@
 
 Here, we use ``FIO v3.3`` for the testing, and the FIO configuration is as below.
 
-In summary, raw FEMU could achieve/scale up to 1 million IOPS!
+**In summary, raw FEMU could achieve/scale up to 1 million IOPS!**
+
+Details below:
 
 ```
 [global]
