@@ -1,10 +1,12 @@
-## How much performance to expect from FEMU SSDs ?
+## How much performance to expect from FEMU?
 
-First, For the ``NoSSD`` mode, it shows the maximum performance that FEMU platform can deliver.
+> First, For the ``NoSSD`` mode, it shows the maximum performance that FEMU platform can deliver.
 
-**Host and VM setup**: Intel I9-7980XE 36-core (HT enabled) CPU at 3.4GHz (after disabling C-states and running host CPUs in ``performance`` mode). The FEMU VM is allocated 8 vCPUs with a guest Linux 4.14. FEMU SSD is 1GB. 
+**Host and VM setup**: Intel I9-7980XE 36-core (HT enabled) CPU at 3.4GHz (after disabling C-states and running host CPUs in ``performance`` mode). The FEMU VM is allocated 8 vCPUs with a guest Linux 4.14. FEMU SSD is 1GB. The rest is the same as in ``run-nossd.sh``. 
 
 Here, we use ``FIO v3.3`` for the testing, and the FIO configuration is as below.
+
+In summary, raw FEMU could achieve/scale up to 1 million IOPS!
 
 ```
 [global]
