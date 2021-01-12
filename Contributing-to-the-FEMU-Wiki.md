@@ -35,7 +35,7 @@ git commit -m "Add your commit msgs"
 git push gh
 ```
 
-4. Reply the FEMU issue (https://github.com/ucare-uchicago/FEMU/issues/44) with the link to your "FEMU.wiki", and I will take a look and merge it to the main FEMU Wiki.
+4. Reply the FEMU Wiki issue (https://github.com/ucare-uchicago/FEMU/issues/44) with the link to your "FEMU.wiki", and I will take a look and merge it to the main FEMU Wiki.
 
 Thanks!
 
