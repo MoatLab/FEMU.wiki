@@ -1,5 +1,5 @@
 
-- **Remap-SSD: Safely and Efficiently Exploiting SSD Address Remapping to Eliminate Duplicate Writes**, **(FAST'21)**. You Zhou, Qiulin Wu, Fei Wu, Hong Jiang, Jian Zhou, Changsheng Xie.
+1. **Remap-SSD: Safely and Efficiently Exploiting SSD Address Remapping to Eliminate Duplicate Writes**, **(FAST'21)**. You Zhou, Qiulin Wu, Fei Wu, Hong Jiang, Jian Zhou, Changsheng Xie.
 
 - **Prolonging 3D NAND SSD Lifetime via Read Latency Relaxation**, **(ASPLOS'21)**. Chun-Yi Liu, Yunju Lee, Myoungsoo Jung, Mahmut Taylan Kandemir, Wonil Choi.
 
@@ -14,5 +14,3 @@
 - **QBLK: Towards Fully Exploiting the Parallelism of Open-Channel SSDs**, **(DATE'19)**. Hongwei Qin, Dan Feng, Wei Tong, Jingning Liu, Yutong Zhao.
 
 - **An Efficient Design and Implementation of Deduplication on Open-Channel SSDs**, **(HPCC'19)**. Qiqi Hu, Jianxi Chen, Dan Feng, Qing Yang, Bo Liu.
-
- 
