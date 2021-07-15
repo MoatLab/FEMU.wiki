@@ -1,7 +1,12 @@
+1. **ZNS+: Advanced Zoned Namespace Interface for Supporting In-Storage Zone Compaction**, **(OSDI'21)**. Kyuhwa Han, Hyunho Gwak, Dongkun Shin, Joo-Young Hwang.
 
 1. **Remap-SSD: Safely and Efficiently Exploiting SSD Address Remapping to Eliminate Duplicate Writes**, **(FAST'21)**. You Zhou, Qiulin Wu, Fei Wu, Hong Jiang, Jian Zhou, Changsheng Xie.
 
 1. **Prolonging 3D NAND SSD Lifetime via Read Latency Relaxation**, **(ASPLOS'21)**. Chun-Yi Liu, Yunju Lee, Myoungsoo Jung, Mahmut Taylan Kandemir, Wonil Choi.
+
+1. **QBLKe: Host-side flash translation layer management for Open-Channel SSDs**, **Journal of Systems Architecture (2021)**, Hongwei Qin, Dan Feng, Wei Tong, Yutong Zhao, Mengye Peng, Jingning Liu
+
+1. **Better Atomic Writes by Exposing the Flash Out-of-Band Area to File Systems**, **(LCTES'21)**. Hongwei Qin, Dan Feng, Wei Tong, Yutong Zhao, Sheng Qiu, Fei Liu, Shu Li
 
 1. **Determinizing Crash Behavior with a Verified Snapshot-Consistent Flash Translation Layer**, **(OSDI'20)**. Yun-Sheng Chang, Yao Hsiao, Tzu-Chi Lin, Che-Wei Tsao, Chun-Feng Wu, Yuan-Hao Chang, Hsiang-Shang Ko, Yu-Fang Chen.
 
