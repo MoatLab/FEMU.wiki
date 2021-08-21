@@ -1,3 +1,7 @@
+1. **IODA: A Host/Device Co-Design for Strong Predictability Contract on Modern Flash Storage**, **(SOSP'21)**. Huaicheng Li, Martin L. Putra, Ronald Shi, Xing Lin, Gregory R. Ganger, Haryadi S. Gunawi
+
+1. **Lightweight Data Lifetime Classification using Migration Counts to Improve Performance and Lifetime of Flash-based SSDs**, **(APSys'21)**. Hyunseung Park, Eunjae Lee, Jaeho Kim, Sam H. Noh
+
 1. **ZNS+: Advanced Zoned Namespace Interface for Supporting In-Storage Zone Compaction**, **(OSDI'21)**. Kyuhwa Han, Hyunho Gwak, Dongkun Shin, Joo-Young Hwang.
 
 1. **Remap-SSD: Safely and Efficiently Exploiting SSD Address Remapping to Eliminate Duplicate Writes**, **(FAST'21)**. You Zhou, Qiulin Wu, Fei Wu, Hong Jiang, Jian Zhou, Changsheng Xie.
