@@ -1,3 +1,7 @@
+1. **Finding the Optimal Execution Scheme of External Mergesort on Solid State Drives**. **(World Wide Web 2021)**. Yubiao Chen, Jianzhong Li, Hong Gao  
+
+1. **SW-WAL: Leveraging Address Remapping of SSDs to Achieve Single-Write Write-Ahead Logging**, **(DATE'21)**. Qiulin Wu, You Zhou, Fei Wu, Ke Wang, Hao Lv, Jiguang Wan, Changsheng Xie
+
 1. **IODA: A Host/Device Co-Design for Strong Predictability Contract on Modern Flash Storage**, **(SOSP'21)**. Huaicheng Li, Martin L. Putra, Ronald Shi, Xing Lin, Gregory R. Ganger, Haryadi S. Gunawi
 
 1. **Lightweight Data Lifetime Classification using Migration Counts to Improve Performance and Lifetime of Flash-based SSDs**, **(APSys'21)**. Hyunseung Park, Eunjae Lee, Jaeho Kim, Sam H. Noh
