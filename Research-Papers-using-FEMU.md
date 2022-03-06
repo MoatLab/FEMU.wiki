@@ -1,4 +1,7 @@
+
 1. **Improving the Reliability of Next Generation SSDs using WOM-v Codes**. **(FAST'22)**. Shehbaz Jaffer, Kaveh Mahdaviani, Bianca Schroeder. **(Best Paper Award)**
+
+1. **Understanding and Exploiting the Full Potential of SSD Address Remapping**. **(TCAD'22)**. Qiulin Wu, You Zhou, Fei Wu, Hong Jiang, Jian Zhou, Changsheng Xie. 
 
 1. **Finding the Optimal Execution Scheme of External Mergesort on Solid State Drives**. **(World Wide Web 2021)**. Yubiao Chen, Jianzhong Li, Hong Gao  
 
