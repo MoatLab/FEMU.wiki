@@ -1,3 +1,5 @@
+1. **Improving the Reliability of Next Generation SSDs using WOM-v Codes**. **(FAST'22)**. Shehbaz Jaffer, Kaveh Mahdaviani, Bianca Schroeder.
+
 1. **Finding the Optimal Execution Scheme of External Mergesort on Solid State Drives**. **(World Wide Web 2021)**. Yubiao Chen, Jianzhong Li, Hong Gao  
 
 1. **SW-WAL: Leveraging Address Remapping of SSDs to Achieve Single-Write Write-Ahead Logging**, **(DATE'21)**. Qiulin Wu, You Zhou, Fei Wu, Ke Wang, Hao Lv, Jiguang Wan, Changsheng Xie
