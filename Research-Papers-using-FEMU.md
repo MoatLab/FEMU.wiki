@@ -1,5 +1,22 @@
 
+
+1. **SimBricks: End-to-End Network System Evaluation with Modular Simulation**. **(SIGCOMM'22)**. Hejing Li, Jialin Li, Antoine Kaufmann
+
+1. **Meta-Block: Exploiting Cross-Layer and Direct Storage Access for Decentralized Blockchain Storage Systems**. **(TC'22)**. Yi Wang, Jing Liao, Jing Yang, Zhengda Li, Chenlin Ma, Rui Mao
+
 1. **Improving the Reliability of Next Generation SSDs using WOM-v Codes**. **(FAST'22)**. Shehbaz Jaffer, Kaveh Mahdaviani, Bianca Schroeder. **(Best Paper Award)**
+
+1. **Generating Realistic Wear Distributions for SSDs**. **(HotStorage'22)**. Ziyang Jiao, Bryan S. Kim
+
+1. **When F2FS Meets Address Remapping**. **(HotStorage'22)**. Yongmyung Lee, Jong-Hyeok Park, Jonggyu Park, Hyunho Gwak, Dongkun Shin, Young Ik Eom, Sang-Won Lee
+
+1. **TailCut: Improving Performance and Lifetime of SSDs Using Pattern-Aware State Encoding**. **(DAC'22)**. Jaeyong Lee, Myungsunk Kim, Wonil Choi, Sanggu Lee, Jihong Kim
+
+1. **Selective Power-Loss-Protection Method for Write Buffer in ZNS SSDs**. **(Electronics'22)**. Junseok Yang, Seokjun Lee, Sungyong Ahn
+
+1. **CoDiscard: A Revenue Model based Cross-layer Cooperative Discarding Mechanism for Flash Memory Devices**. **(JSA'22)**. Xiaoliu Feng, Xianzhang Chen, Ruolan Li, Jiali Li, Chunlin Song, Duo Liu, Yujuan Tan, Lei Qiao
+
+1. **NASA: NVM-Assisted Secure Deletion for Flash Memory**. **(TCAD'22)**. Weidong Zhu, Kevin R. B. Butler
 
 1. **Understanding and Exploiting the Full Potential of SSD Address Remapping**. **(TCAD'22)**. Qiulin Wu, You Zhou, Fei Wu, Hong Jiang, Jian Zhou, Changsheng Xie. 
 
