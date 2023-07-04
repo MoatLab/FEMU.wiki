@@ -1,6 +1,21 @@
+
 1. **Holistic and Opportunistic Scheduling of Background I/Os in Flash-based SSDs**. **(TC'23)**. Yu Wang, You Zhou, Fei Wu, Yu Zhong, Jian Zhou, Zhonghai Lu, Shu Li, Zhenghong Wang, Changsheng Xie
 
-1. **SimBricks: End-to-End Network System Evaluation with Modular Simulation**. **(SIGCOMM'22)**. Hejing Li, Jialin Li, Antoine Kaufmann
+1. **NVMeVirt: A Versatile Software-defined Virtual NVMe Device**. **(FAST'23)**. Sang-Hoon Kim, Jaehoon Shim, Seongyeop Jeong, Jin-Soo Kim
+
+1. **DECC: Differential ECC for Read Performance Optimization on High-Density NAND Flash Memory**. **(ASPDAC '23)**. Yunpeng Song, Yina Lv, Liang Shi
+
+1. **ConfZNS : A Novel Emulator for Exploring Design Space of ZNS**. **(SYSTOR'23)**. Inho Song, Myounghoon Oh, Bryan S. Kim, Seehwan Yoo, Jaedong Lee, Jongmoo Choi
+
+1. **Optimizing Data Migration for Garbage Collection in ZNS SSDs**. **(DATE'23)**. Zhenhua Tan, Linbo Long, Renping Liu, Congming Gao, Yi Jiang, Yan Liu
+
+1. **zCeph: Achieving High Performance On Storage System Using Small Zoned ZNS SSD**. **(SAC'23)**. Jin Yong Ha, Heon Young Yeom
+
+1. **Design of a High-Performance, High-Endurance Key-Value SSD for Large-Key Workloads**. **(IEEE CAL'23)**. Chanyoung Park, Chun-Yi Liu, Kyungtae Kang, Mahmut Kandemir, Wonil Choi
+
+1. **CFIO: A conflict-free I/O mechanism to fully exploit internal parallelism for Open-Channel SSDs**. **(JSA'23)**. Jinbin Zhu, Liang Wang, Limin Xiao, Lei Liu, Guangjun Qi
+
+1. **An Efficient F2FS GC Scheme for Improving I/O Latency of Foreground Application**. **(ICCE'23)**. Manjong Lee, Jonggyu Pa, Young Ik Eom
 
 1. **SimBricks: End-to-End Network System Evaluation with Modular Simulation**. **(SIGCOMM'22)**. Hejing Li, Jialin Li, Antoine Kaufmann
 
