@@ -1,5 +1,7 @@
 1. **Eliminating Storage Management Overhead of Deduplication over SSD Arrays Through a Hardware/Software Co-Design**. **(ASPLOS'24)**. Yuhong Wen, Xiaogang Zhao, You Zhou, Tong Zhang, Shangjun Yang, Changsheng Xie, Fei Wu
 
+1. **The Design and Implementation of a Capacity-Variant Storage System**. **(FAST'24)**. Ziyang Jiao, Xiangqun Zhang, Hojin Shin, Jongmoo Choi, Bryan S. Kim
+
 1. **LearnedFTL: A Learning-based Page-level FTL for Reducing Double Reads in Flash-based SSDs**. **(HPCA'24)**. Shengzhe Wang, Zihang Lin, Suzhen Wu, Hong Jiang, Jie Zhang, Bo Mao
 
 1. **WA-Zone: Wear-Aware Zone Management Optimization for LSM-Tree on ZNS SSDs**. **(TACO'24)**. Linbo Long, Shuiyong He, Jingcheng Shen, Renping Liu, Zhenhua Tan, Congming Gao, Duo Liu, Kan Zhong, Yi Jiang
