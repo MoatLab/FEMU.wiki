@@ -1,3 +1,7 @@
+1. **ScalaAFA: Constructing User-Space All-Flash Array Engine with Holistic Designs**. **(ATC'24)**. Shushu Yi, Xiurui Pan, Qiao Li, Qiang Li, Chenxi Wang, Bo Mao, Myoungsoo Jung, Jie Zhang
+
+1. **ScalaCache: Scalable User-Space Page Cache Management with Software-Hardware Coordination**. **(ATC'24)**. Li Peng, Yuda An, You Zhou, Chenxi Wang, Qiao Li, Chuanning Cheng, Jie Zhang
+
 1. **Eliminating Storage Management Overhead of Deduplication over SSD Arrays Through a Hardware/Software Co-Design**. **(ASPLOS'24)**. Yuhong Wen, Xiaogang Zhao, You Zhou, Tong Zhang, Shangjun Yang, Changsheng Xie, Fei Wu
 
 1. **The Design and Implementation of a Capacity-Variant Storage System**. **(FAST'24)**. Ziyang Jiao, Xiangqun Zhang, Hojin Shin, Jongmoo Choi, Bryan S. Kim
